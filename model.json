@@ -1,0 +1,485 @@
+{
+  "pageCount": 4,
+  "page": 1,
+  "size": 10,
+  "totalCount": 38,
+  "data": [
+    {
+      "id": 38,
+      "createdAt": "2026-06-07T13:08:58.948Z",
+      "updatedAt": "2026-06-07T13:08:58.948Z",
+      "status": "delivered",
+      "isMainTranscript": 0,
+      "organizationId": 545,
+      "reportId": 20,
+      "images": {
+        "id": 64,
+        "createdAt": "2026-06-07T13:08:58.964Z",
+        "updatedAt": "2026-06-07T13:08:58.964Z",
+        "type": "buildingSupervisionReport",
+        "pictureType": "document",
+        "activationStatus": "active",
+        "title": "گزارش نظارتی",
+        "description": null,
+        "senderId": null,
+        "ticketId": null,
+        "userId": null,
+        "userModificationId": null,
+        "buildingSupervisionReportId": null,
+        "reportTranscriptId": 38,
+        "buildingId": null,
+        "buildingModificationId": null,
+        "checklistPhraseAnswerId": null,
+        "chatMessageId": null,
+        "slideshowId": null,
+        "files": [
+          {
+            "id": 64,
+            "createdAt": "2026-06-07T13:08:58.979Z",
+            "updatedAt": "2026-06-07T13:08:58.979Z",
+            "filename": "report-transcript-10.png",
+            "groupId": 64
+          }
+        ]
+      },
+      "organization": {
+        "id": 545,
+        "createdAt": "2026-06-07T13:08:55.289Z",
+        "updatedAt": "2026-06-07T13:08:55.289Z",
+        "type": "laborDepartment",
+        "title": "اداره کار",
+        "district": null,
+        "canSendReportTo": 1,
+        "canBeSupplied": 1,
+        "cityId": 110,
+        "addressId": 545,
+        "address": {
+          "id": 545,
+          "createdAt": "2026-06-07T13:08:52.901Z",
+          "updatedAt": "2026-06-07T13:08:52.901Z",
+          "type": "organization",
+          "title": "آدرس نمونه برای اداره کار",
+          "text": "آدرس نمونه برای اداره کار",
+          "location": null,
+          "isFavorite": 0,
+          "userId": null
+        },
+        "city": {
+          "id": 110,
+          "createdAt": "2026-06-07T13:08:42.973Z",
+          "updatedAt": "2026-06-07T13:08:42.973Z",
+          "title": "دزفول",
+          "slug": "Dezful",
+          "provinceId": 8,
+          "province": {
+            "id": 8,
+            "createdAt": "2026-06-07T13:08:42.729Z",
+            "updatedAt": "2026-06-07T13:08:42.729Z",
+            "title": "خوزستان",
+            "slug": "Khuzestan"
+          },
+          "municipalityDistrictCount": 3
+        }
+      },
+      "report": {
+        "id": 20,
+        "createdAt": "2026-06-07T13:08:58.733Z",
+        "updatedAt": "2026-06-07T13:08:58.733Z",
+        "type": "archive",
+        "supervisionStart": null,
+        "supervisionEnd": null,
+        "reportLevel": null,
+        "floor": "2",
+        "violation": null,
+        "inspectionDate": "2025-08-20T10:00:00.000Z",
+        "number": "20/124897/0000000",
+        "electronicNumber": "E-000020",
+        "title": "بایگانی delivered",
+        "status": "delivered",
+        "supplierType": "user",
+        "subscriptionPlanLevel": 1,
+        "checklistId": null,
+        "buildingConstructionSubStageId": 8,
+        "buildingSupervisionId": 20,
+        "buildingConstructionLevelId": null,
+        "buildingSupervision": {
+          "id": 20,
+          "createdAt": "2026-06-07T13:08:58.660Z",
+          "updatedAt": "2026-06-07T13:08:58.660Z",
+          "status": "active",
+          "substituteRejectionMessage": null,
+          "supervisionStartDate": "2024-09-01T07:15:00.000Z",
+          "supervisionEndDate": "2025-03-01T07:15:00.000Z",
+          "buildingSupervisoryField": "civil",
+          "buildingId": 4,
+          "buildingSupervisorId": 22,
+          "building": {
+            "id": 4,
+            "createdAt": "2026-06-07T13:08:58.607Z",
+            "updatedAt": "2026-06-07T13:08:58.607Z",
+            "status": "underConstruction",
+            "buildingType": "concrete",
+            "buildingGroup": "C",
+            "uniqueCode": "547537",
+            "reconstructionCode": "1-10-13-1-14-1-",
+            "buildingPlanNumber": "423454",
+            "buildingPermitNumber": null,
+            "buildingFileNumber": null,
+            "buildingArea": 2400,
+            "permittedFloorsCount": 7,
+            "permittedBuiltArea": 2400,
+            "municipalityDistrict": 3,
+            "location": "32.0456,48.8567",
+            "address": "بلوار آزادگان",
+            "title": "ساختمان اداری شوشتر",
+            "buildingFileIssueDate": null,
+            "buildingFileExpirationDate": null,
+            "UTMZone": null,
+            "UTMX": null,
+            "UTMY": null,
+            "secretariatDate": null,
+            "ownerId": 4,
+            "agentId": null,
+            "cityId": 114,
+            "creatorId": null,
+            "owner": {
+              "id": 4,
+              "createdAt": "2026-06-07T13:08:57.565Z",
+              "updatedAt": "2026-06-07T13:08:57.565Z",
+              "type": "buildingOwner",
+              "activationStatus": "active",
+              "firstName": "owner",
+              "lastName": "test",
+              "username": "owner test",
+              "gender": "male",
+              "mobile": "09360904133",
+              "email": null,
+              "nationalCode": "1990861490",
+              "cityId": 110,
+              "city": {
+                "id": 110,
+                "createdAt": "2026-06-07T13:08:42.973Z",
+                "updatedAt": "2026-06-07T13:08:42.973Z",
+                "title": "دزفول",
+                "slug": "Dezful",
+                "provinceId": 8,
+                "province": {
+                  "id": 8,
+                  "createdAt": "2026-06-07T13:08:42.729Z",
+                  "updatedAt": "2026-06-07T13:08:42.729Z",
+                  "title": "خوزستان",
+                  "slug": "Khuzestan"
+                },
+                "municipalityDistrictCount": 3
+              },
+              "wallet": null,
+              "adminDetails": null,
+              "buildingSupervisorDetails": null,
+              "buildingOwnerDetails": {
+                "id": 1,
+                "createdAt": "2026-06-07T13:08:57.532Z",
+                "updatedAt": "2026-06-07T13:08:57.532Z"
+              },
+              "incompleteFields": [],
+              "fileGroups": [],
+              "profileImage": null,
+              "activePackages": [],
+              "activeSubscriptionPlan": null,
+              "remainingReportSupplyCount": 0,
+              "lastActivityDate": null,
+              "hasCompleteInformation": true,
+              "hasPassword": true
+            },
+            "agent": null,
+            "city": {
+              "id": 114,
+              "createdAt": "2026-06-07T13:08:42.978Z",
+              "updatedAt": "2026-06-07T13:08:42.978Z",
+              "title": "شوشتر",
+              "slug": "Shushtar",
+              "provinceId": 8,
+              "province": {
+                "id": 8,
+                "createdAt": "2026-06-07T13:08:42.729Z",
+                "updatedAt": "2026-06-07T13:08:42.729Z",
+                "title": "خوزستان",
+                "slug": "Khuzestan"
+              },
+              "municipalityDistrictCount": null
+            },
+            "progressPercentage": 100,
+            "fileGroups": [
+              {
+                "id": 30,
+                "createdAt": "2026-06-07T13:08:58.614Z",
+                "updatedAt": "2026-06-07T13:08:58.614Z",
+                "type": "supervisionCommitmentSheet",
+                "pictureType": "document",
+                "activationStatus": "active",
+                "title": "تعهد نظارت",
+                "description": null,
+                "senderId": null,
+                "ticketId": null,
+                "userId": null,
+                "userModificationId": null,
+                "buildingSupervisionReportId": null,
+                "reportTranscriptId": null,
+                "buildingId": 4,
+                "buildingModificationId": null,
+                "checklistPhraseAnswerId": null,
+                "chatMessageId": null,
+                "slideshowId": null,
+                "files": [
+                  {
+                    "id": 30,
+                    "createdAt": "2026-06-07T13:08:58.618Z",
+                    "updatedAt": "2026-06-07T13:08:58.618Z",
+                    "filename": "supervision-commitment-sheet-4.jpg",
+                    "groupId": 30
+                  }
+                ]
+              }
+            ],
+            "supervisionCommitmentSheet": {
+              "id": 30,
+              "createdAt": "2026-06-07T13:08:58.614Z",
+              "updatedAt": "2026-06-07T13:08:58.614Z",
+              "type": "supervisionCommitmentSheet",
+              "pictureType": "document",
+              "activationStatus": "active",
+              "title": "تعهد نظارت",
+              "description": null,
+              "senderId": null,
+              "ticketId": null,
+              "userId": null,
+              "userModificationId": null,
+              "buildingSupervisionReportId": null,
+              "reportTranscriptId": null,
+              "buildingId": 4,
+              "buildingModificationId": null,
+              "checklistPhraseAnswerId": null,
+              "chatMessageId": null,
+              "slideshowId": null,
+              "files": [
+                {
+                  "id": 30,
+                  "createdAt": "2026-06-07T13:08:58.618Z",
+                  "updatedAt": "2026-06-07T13:08:58.618Z",
+                  "filename": "supervision-commitment-sheet-4.jpg",
+                  "groupId": 30
+                }
+              ]
+            },
+            "images": [],
+            "buildingPermit": null,
+            "additionalBuildingPermit": null,
+            "hasCompleteInformation": true
+          },
+          "buildingSupervisor": {
+            "id": 22,
+            "createdAt": "2026-06-07T13:08:57.589Z",
+            "updatedAt": "2026-06-07T13:08:57.589Z",
+            "type": "buildingSupervisor",
+            "activationStatus": "active",
+            "firstName": "بهروز",
+            "lastName": "ملکی",
+            "username": "بهروز ملکی",
+            "gender": "male",
+            "mobile": "09121000017",
+            "email": null,
+            "nationalCode": "1050000171",
+            "cityId": 110,
+            "city": {
+              "id": 110,
+              "createdAt": "2026-06-07T13:08:42.973Z",
+              "updatedAt": "2026-06-07T13:08:42.973Z",
+              "title": "دزفول",
+              "slug": "Dezful",
+              "provinceId": 8,
+              "province": {
+                "id": 8,
+                "createdAt": "2026-06-07T13:08:42.729Z",
+                "updatedAt": "2026-06-07T13:08:42.729Z",
+                "title": "خوزستان",
+                "slug": "Khuzestan"
+              },
+              "municipalityDistrictCount": 3
+            },
+            "wallet": null,
+            "adminDetails": null,
+            "buildingSupervisorDetails": {
+              "id": 19,
+              "createdAt": "2026-06-07T13:08:57.553Z",
+              "updatedAt": "2026-06-07T13:08:57.553Z",
+              "address": "دزفول",
+              "fatherName": "رضا",
+              "birthCertificateNumber": null,
+              "birthCertificateIssuePlace": null,
+              "occupationLicenseNumber": "11-222-33317",
+              "grade": 3,
+              "location": null,
+              "buildingSupervisoryField": "civil",
+              "occupationLicenseImage": {
+                "id": 22,
+                "createdAt": "2026-06-07T13:08:57.644Z",
+                "updatedAt": "2026-06-07T13:08:57.644Z",
+                "type": "occupationLicense",
+                "pictureType": "document",
+                "activationStatus": "active",
+                "title": "پروانه اشتغال",
+                "description": null,
+                "senderId": null,
+                "ticketId": null,
+                "userId": 22,
+                "userModificationId": null,
+                "buildingSupervisionReportId": null,
+                "reportTranscriptId": null,
+                "buildingId": null,
+                "buildingModificationId": null,
+                "checklistPhraseAnswerId": null,
+                "chatMessageId": null,
+                "slideshowId": null,
+                "files": [
+                  {
+                    "id": 22,
+                    "createdAt": "2026-06-07T13:08:57.676Z",
+                    "updatedAt": "2026-06-07T13:08:57.676Z",
+                    "filename": "occupation-license-image-22.jpg",
+                    "groupId": 22
+                  }
+                ]
+              },
+              "buildingCount": 1,
+              "reportCount": 1,
+              "reportTranscriptCount": 0
+            },
+            "buildingOwnerDetails": null,
+            "incompleteFields": [],
+            "fileGroups": [
+              {
+                "id": 22,
+                "createdAt": "2026-06-07T13:08:57.644Z",
+                "updatedAt": "2026-06-07T13:08:57.644Z",
+                "type": "occupationLicense",
+                "pictureType": "document",
+                "activationStatus": "active",
+                "title": "پروانه اشتغال",
+                "description": null,
+                "senderId": null,
+                "ticketId": null,
+                "userId": 22,
+                "userModificationId": null,
+                "buildingSupervisionReportId": null,
+                "reportTranscriptId": null,
+                "buildingId": null,
+                "buildingModificationId": null,
+                "checklistPhraseAnswerId": null,
+                "chatMessageId": null,
+                "slideshowId": null,
+                "files": [
+                  {
+                    "id": 22,
+                    "createdAt": "2026-06-07T13:08:57.676Z",
+                    "updatedAt": "2026-06-07T13:08:57.676Z",
+                    "filename": "occupation-license-image-22.jpg",
+                    "groupId": 22
+                  }
+                ]
+              }
+            ],
+            "profileImage": null,
+            "activePackages": [],
+            "activeSubscriptionPlan": null,
+            "remainingReportSupplyCount": 0,
+            "lastActivityDate": null,
+            "hasCompleteInformation": true,
+            "hasPassword": true
+          },
+          "supervisionDuration": 6
+        },
+        "checklist": null,
+        "buildingConstructionSubStage": {
+          "id": 8,
+          "createdAt": "2026-06-07T13:08:58.297Z",
+          "updatedAt": "2026-06-07T13:08:58.297Z",
+          "title": "اجرای تیغه بندی داخلی و خارجی",
+          "stageId": 4,
+          "stage": {
+            "id": 4,
+            "createdAt": "2026-06-07T13:08:58.286Z",
+            "updatedAt": "2026-06-07T13:08:58.286Z",
+            "title": "سفت کاری"
+          }
+        },
+        "transcripts": [
+          {
+            "id": 37,
+            "createdAt": "2026-06-07T13:08:58.946Z",
+            "updatedAt": "2026-06-07T13:08:58.946Z",
+            "status": "delivered",
+            "isMainTranscript": 1,
+            "organizationId": 542,
+            "reportId": 20,
+            "organization": {
+              "id": 542,
+              "createdAt": "2026-06-07T13:08:55.285Z",
+              "updatedAt": "2026-06-07T13:08:55.285Z",
+              "type": "municipality",
+              "title": "شهرداری",
+              "district": 2,
+              "canSendReportTo": 1,
+              "canBeSupplied": 1,
+              "cityId": 110,
+              "addressId": 542,
+              "address": {
+                "id": 542,
+                "createdAt": "2026-06-07T13:08:52.897Z",
+                "updatedAt": "2026-06-07T13:08:52.897Z",
+                "type": "organization",
+                "title": "آدرس نمونه برای شهرداری",
+                "text": "آدرس نمونه برای شهرداری",
+                "location": null,
+                "isFavorite": 0,
+                "userId": null
+              }
+            },
+
+            "images": {
+              "id": 63,
+              "createdAt": "2026-06-07T13:08:58.963Z",
+              "updatedAt": "2026-06-07T13:08:58.963Z",
+              "type": "buildingSupervisionReport",
+              "pictureType": "document",
+              "activationStatus": "active",
+              "title": "گزارش نظارتی",
+              "description": null,
+              "senderId": null,
+              "ticketId": null,
+              "userId": null,
+              "userModificationId": null,
+              "buildingSupervisionReportId": null,
+              "reportTranscriptId": 37,
+              "buildingId": null,
+              "buildingModificationId": null,
+              "checklistPhraseAnswerId": null,
+              "chatMessageId": null,
+              "slideshowId": null,
+              "files": [
+                {
+                  "id": 63,
+                  "createdAt": "2026-06-07T13:08:58.978Z",
+                  "updatedAt": "2026-06-07T13:08:58.978Z",
+                  "filename": "report-transcript-9.png",
+                  "groupId": 63
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+
+
+
